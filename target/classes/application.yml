@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: femfit-shop
+  profiles:
+    active: dev
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+
+femfit:
+  jwt:
+    secret: ${JWT_SECRET:my-very-secret-key-for-development-only-change-in-prod}
+    access-token-expiration: 900000      # 15 minutos em ms
+    refresh-token-expiration: 604800000  # 7 dias em ms
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
