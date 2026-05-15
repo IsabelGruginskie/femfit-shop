@@ -42,11 +42,19 @@ Linguagem: português, simples e direto.
   - Métodos: findAll, findById (com orElseThrow), save, delete
   - Exercício: criou ProductService, UserService, CategoryService ✅
 
+### 2026-05-15
+- **Controller REST** — camada HTTP com `@RestController`, `@RequestMapping`, `@GetMapping`, `@PostMapping`, `@PutMapping`, `@DeleteMapping`
+  - `@PathVariable` captura `{id}` da URL, `@RequestBody` captura o JSON do corpo
+  - Injeção do Service via construtor (igual ao Service com Repository)
+  - Convenção REST: URLs no plural (`/products`, `/categories`)
+  - Erros cometidos e corrigidos: `categoryService()` com parênteses errado, tipo de retorno `Product` em vez de `Category`, import desnecessário
+  - Exercício: criou ProductController e CategoryController ✅
+
 ## Próximos tópicos (ordem sugerida)
 1. ~~Migrations Flyway~~ ✅
 2. ~~Repository~~ ✅
 3. ~~Service~~ ✅
-4. Controller REST (endpoints HTTP)
+4. ~~Controller REST~~ ✅
 5. DTOs (separar o que entra/sai da API da entidade do banco)
 6. Spring Security + JWT (autenticação)
 7. Testes com Testcontainers
